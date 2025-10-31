@@ -1,0 +1,21 @@
+# Social Media Scraper Dependencies
+
+# Web scraping and automation
+selenium>=4.15.0
+webdriver-manager>=4.0.1
+
+# HTTP requests
+requests>=2.31.0
+
+# Data handling
+python-dateutil>=2.8.2
+
+# Optional: For advanced scraping
+beautifulsoup4>=4.12.0
+lxml>=4.9.3
+
+# Optional: For Twitter API access (if using API method)
+tweepy>=4.14.0
+
+# Optional: For rate limiting
+ratelimit>=2.2.1
